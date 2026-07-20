@@ -41,8 +41,7 @@ Only the listed damage causes will be prevented from destroying dropped death it
 
 ## Compatibility
 
-- **PaperMC** 1.20+
-- Bukkit-compatible APIs
+- **PaperMC** 1.21.11
 
 ## License
 
