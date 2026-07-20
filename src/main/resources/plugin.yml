@@ -1,0 +1,9 @@
+name: DeathDropProtection
+prefix: [ DeathDropProtection ]
+version: '${version}'
+
+main: de.MausDragoner431.deathDropProtection.DeathDropProtection
+api-version: '1.21.11'
+load: POSTWORLD
+
+authors: [ MausDragoner431, WoodExplosive ]

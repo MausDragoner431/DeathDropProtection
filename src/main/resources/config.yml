@@ -1,0 +1,21 @@
+#
+# Available causes for dropped items:
+#
+# FIRE - Item is destroyed by direct fire.
+# FIRE_TICK - Item burns over time.
+# LAVA - Item is destroyed by lava.
+# ENTITY_EXPLOSION - Item is destroyed by an entity explosion (e.g., Creeper).
+# BLOCK_EXPLOSION - Item is destroyed by a block explosion (e.g., TNT).
+# VOID - Item falls into the void and is removed.
+# CACTUS - Item is destroyed by a cactus. (Handled as CONTACT in Bukkit/Paper)
+# CONTACT - Item is destroyed by contact with damaging blocks such as cactus.
+#
+
+protect_against:
+  - "ENTITY_EXPLOSION"
+  - "BLOCK_EXPLOSION"
+  - "LAVA"
+  - "FIRE"
+  - "FIRE_TICK"
+  - "VOID"
+  - "CONTACT"
